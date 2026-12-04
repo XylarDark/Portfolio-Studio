@@ -6,6 +6,7 @@ import { HOMEWORLD_TOOLING_SHOWCASE } from './toolingShowcase'
 export const PUBLIC_PORTFOLIO_SLUG = 'admin'
 
 export const PUBLIC_RESUME_PATH = '/resumes/luke-thompson-gamedev.pdf'
+export const PUBLIC_AI_TOOLING_RESUME_PATH = '/resumes/luke-thompson-ai-tooling.pdf'
 
 export const PUBLIC_PORTFOLIO = {
   displayName: 'Luke Thompson',
