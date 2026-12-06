@@ -16,8 +16,6 @@ export const PUBLIC_PORTFOLIO = {
     'I design tools, agent harnesses, and gameplay systems. I built and run DreamFlow, my agentic harness: every change is a small pull request, tests are written first and must fail before the code is written, and CI must pass before a change merges. I have also been developing HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning (in development since February 2026), and I shipped Shift, a playable Phaser 3 shop-and-delivery game. Open to remote Unreal and tools work, or hybrid / on-site in the GTA–Hamilton area.',
   githubHref: 'https://github.com/XylarDark',
   githubLabel: 'github.com/XylarDark',
-  githubOrgHref: 'https://github.com/DreamStead',
-  githubOrgLabel: 'DreamStead on GitHub',
   xHref: 'https://x.com/DreamSteadDev',
   xLabel: 'DreamStead on X',
   linkedinHref: 'https://www.linkedin.com/in/stevenlthompson1/',
@@ -71,27 +69,8 @@ export const HOMEWORLD_FIGURES: PitchFigure[] = [
   },
 ]
 
-export const DREAMFLOW_PROJECT: PitchProject = {
-  title: 'DreamFlow — agentic dev harness I built and run',
-  meta: 'Nov 2026 – present · Independent (solo) · Python · dreamstead.ca/dreamflow',
-  summary:
-    'DreamFlow is the agentic development harness I built and run for my own work. It is not a product for sale, and it is not how I deliver client Unreal work today. I treat model output as a guess, never as proof, and I can walk through the work on request.',
-  bullets: [
-    'I built it to direct coding agents without taking “done” at their word. The harness is how I work, not something a client installs.',
-    'A walkthrough is available on request. There is no public repository.',
-  ],
-  links: [{ label: 'DreamFlow at DreamStead', href: 'https://dreamstead.ca/dreamflow' }],
-  note: 'Private repository — walkthrough available on request.',
-  figures: [
-    {
-      src: '/media/dreamflow-six-steps.webp',
-      fallbackSrc: '/media/dreamflow-six-steps.jpg',
-      alt: 'DreamFlow: six steps from a rough request to a small, tested change.',
-      caption: 'DreamFlow: six steps from a rough request to a small, tested change.',
-      kind: 'diagram',
-    },
-  ],
-}
+export { DREAMFLOW_PROJECT } from './dreamflowProject'
+import { DREAMFLOW_PROJECT } from './dreamflowProject'
 
 export const PUBLIC_PROJECTS: { featured?: boolean; project: PitchProject }[] = [
   {

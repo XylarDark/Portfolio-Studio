@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useState, type KeyboardEvent } from 'react'
+import { Fragment, useEffect, useMemo, useState, type KeyboardEvent } from 'react'
 import { Link, Navigate, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { ContactForm } from '../components/ContactForm'
 import { MediaViewer } from '../components/MediaViewer'
 import { CtaLink, FigureGallery, ProjectCard, ShowcaseSection } from '../components/PitchContent'
 import { useAuth } from '../context/AuthContext'
 import { fetchPortfolioBySlug } from '../lib/api'
+import { DREAMFLOW_SHOWCASE } from '../lib/dreamflowShowcase'
 import { detectKind } from '../lib/files'
 import {
   DREAMFLOW_PROJECT,
@@ -58,7 +59,6 @@ function fallbackProfile(slug: string): Profile {
 function SocialLinks() {
   const items = [
     { href: PUBLIC_PORTFOLIO.githubHref, label: 'GitHub' },
-    { href: PUBLIC_PORTFOLIO.githubOrgHref, label: PUBLIC_PORTFOLIO.githubOrgLabel },
     { href: PUBLIC_PORTFOLIO.xHref, label: PUBLIC_PORTFOLIO.xLabel },
     { href: PUBLIC_PORTFOLIO.linkedinHref, label: PUBLIC_PORTFOLIO.linkedinLabel },
   ]
@@ -169,7 +169,10 @@ function ProjectsPanel() {
       </div>
       <div className="public-featured">
         {featured.map((row) => (
-          <ProjectCard key={row.project.title} project={row.project} featured />
+          <Fragment key={row.project.title}>
+            <ProjectCard project={row.project} featured />
+            {row.project === DREAMFLOW_PROJECT ? <ShowcaseSection showcase={DREAMFLOW_SHOWCASE} /> : null}
+          </Fragment>
         ))}
       </div>
       {other.length ? (
@@ -235,9 +238,6 @@ function ResumePanel({
         <a className="cta ghost" href={PUBLIC_PORTFOLIO.githubHref} target="_blank" rel="noreferrer">
           GitHub
         </a>
-        <a className="cta ghost" href={PUBLIC_PORTFOLIO.githubOrgHref} target="_blank" rel="noopener noreferrer">
-          {PUBLIC_PORTFOLIO.githubOrgLabel}
-        </a>
         <a
           className="cta ghost"
           href={PUBLIC_PORTFOLIO.xHref}
@@ -283,9 +283,6 @@ function ContactPanel({
         <CtaLink link={{ label: 'Hire me via DreamStead', href: 'https://dreamstead.ca/#contact' }} className="cta primary" />
         <a className="cta ghost" href={PUBLIC_PORTFOLIO.githubHref} target="_blank" rel="noreferrer">
           GitHub
-        </a>
-        <a className="cta ghost" href={PUBLIC_PORTFOLIO.githubOrgHref} target="_blank" rel="noopener noreferrer">
-          {PUBLIC_PORTFOLIO.githubOrgLabel}
         </a>
         <a
           className="cta ghost"
