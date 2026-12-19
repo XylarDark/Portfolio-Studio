@@ -22,11 +22,18 @@ export type PitchFigure = {
   fallbackSrc?: string
 }
 
+export type PitchProjectSection = {
+  heading: string
+  bullets: string[]
+}
+
 export type PitchProject = {
   title: string
   meta: string
   summary: string
   bullets?: string[]
+  /** Optional titled bullet lists (e.g. deliverables and roadmap waves). */
+  sections?: PitchProjectSection[]
   links?: PitchLink[]
   note?: string
   figures?: PitchFigure[]

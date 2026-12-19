@@ -13,7 +13,7 @@ export const PUBLIC_PORTFOLIO = {
   headline: 'Tools Engineer (AI & Games)',
   location: 'Hamilton, ON',
   lede:
-    'I design tools, agent harnesses, and gameplay systems. I built and run DreamFlow, my agentic harness: every change is a small pull request, tests are written first and must fail before the code is written, and CI must pass before a change merges. I have also been developing HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning (in development since February 2026), and I shipped Shift, a playable Phaser 3 shop-and-delivery game. Open to remote Unreal and tools work, or hybrid / on-site in the GTA–Hamilton area.',
+    'I design tools, agent harnesses, and gameplay systems. I built and run DreamFlow, my agentic harness, which turns an idea into small, tested changes that match what was meant, with a person keeping the last word. I have also been developing HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning (in development since February 2026), and I shipped Shift, a playable Phaser 3 shop-and-delivery game. Open to remote Unreal and tools work, or hybrid / on-site in the GTA–Hamilton area.',
   githubHref: 'https://github.com/XylarDark',
   githubLabel: 'github.com/XylarDark',
   xHref: 'https://x.com/DreamSteadDev',
@@ -29,7 +29,7 @@ export const PUBLIC_PORTFOLIO = {
 }
 
 export const PUBLIC_SKILLS: { label: string; value: string }[] = [
-  { label: 'AI & agents', value: 'Agent harnesses, coding agents I direct, test-first gates, CI merge gates' },
+  { label: 'AI & agents', value: 'Agent harnesses, coding agents I direct, test automation, CI' },
   { label: 'Languages', value: 'C++, C#, TypeScript/JavaScript, Python, HTML/CSS' },
   { label: 'Game', value: 'Unreal Engine 5.8, Unreal editor tools and plugins, PCG, Phaser 3, Unity' },
   { label: 'Web & data', value: 'React, Vite, ASP.NET, SQL, REST APIs' },
