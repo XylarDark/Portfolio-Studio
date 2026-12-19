@@ -317,7 +317,8 @@ export function PublicPortfolioPage() {
   const navigate = useNavigate()
   const { profile: me } = useAuth()
   const [bundle, setBundle] = useState<PortfolioBundle | null>(null)
-  const [loading, setLoading] = useState(isSupabaseConfigured)
+  // The public portfolio is built from static content, so never hold it behind the live profile fetch.
+  const [loading, setLoading] = useState(false)
   const [resumeViewer, setResumeViewer] = useState<ViewerAsset | null>(null)
 
   const allowed = slug === PUBLIC_PORTFOLIO_SLUG
@@ -353,7 +354,6 @@ export function PublicPortfolioPage() {
   useEffect(() => {
     if (!allowed || !isSupabaseConfigured) return
     let cancelled = false
-    setLoading(true)
     ;(async () => {
       try {
         const data = await fetchPortfolioBySlug(slug)
