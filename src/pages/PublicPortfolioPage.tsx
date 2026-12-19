@@ -1,11 +1,10 @@
-import { Fragment, useEffect, useMemo, useState, type KeyboardEvent } from 'react'
+import { useEffect, useMemo, useState, type KeyboardEvent } from 'react'
 import { Link, Navigate, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { ContactForm } from '../components/ContactForm'
 import { MediaViewer } from '../components/MediaViewer'
 import { CtaLink, FigureGallery, ProjectCard, ShowcaseSection } from '../components/PitchContent'
 import { useAuth } from '../context/AuthContext'
 import { fetchPortfolioBySlug } from '../lib/api'
-import { DREAMFLOW_SHOWCASE } from '../lib/dreamflowShowcase'
 import { detectKind } from '../lib/files'
 import {
   DREAMFLOW_PROJECT,
@@ -169,10 +168,7 @@ function ProjectsPanel() {
       </div>
       <div className="public-featured">
         {featured.map((row) => (
-          <Fragment key={row.project.title}>
-            <ProjectCard project={row.project} featured />
-            {row.project === DREAMFLOW_PROJECT ? <ShowcaseSection showcase={DREAMFLOW_SHOWCASE} /> : null}
-          </Fragment>
+          <ProjectCard key={row.project.title} project={row.project} featured />
         ))}
       </div>
       {other.length ? (
