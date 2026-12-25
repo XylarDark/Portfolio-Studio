@@ -35,7 +35,7 @@ const PORTFOLIO_STUDIO: PitchProject = {
 
 const HOMEWORLD_CPP: PitchProject = {
   title: 'HomeWorld — C++ prototyping environment, test and build automation',
-  meta: 'Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python',
+  meta: 'Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python',
   summary:
     'A solo Unreal Engine 5.8 / C++ project. Alongside the game code I built Python tooling, a headless test runner that refuses false passes, and a build wrapper with a machine-wide queue. Some code is written by AI coding agents under my direction; source changes wait for my review.',
   note: 'Private repository — code walkthrough available on request.',
@@ -52,15 +52,15 @@ export const L3HARRIS_PITCH: Pitch = {
   letter: [
     'I’m applying for the Associate, Embedded Software Developer role in Waterdown (Req 47506). I live in Hamilton, so Waterdown is a short commute, and I’m available immediately.',
     'The closest professional match I have is TruckSail (Feb 2020 – Jan 2021), where I wrote C++ firmware for truck ECU devices on STM32 (Arm) with CAN bus, and did defect finding for reliability. That work sits next to several of the preferred capabilities on the posting: embedded C/C++, Arm processors, and interfaces such as CAN.',
-    'Since February 2026 I’ve been building HomeWorld, a solo Unreal Engine 5.8 / C++ project. Alongside the game code I built Python tooling and a headless test runner that refuses a false “pass” — it hard-fails on an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries, each with a regression test — and a build wrapper with one machine-wide queue so parallel jobs can’t collide. I also use Git, compilation toolchains, and both Windows and Linux as host systems. Some HomeWorld code is written by AI coding agents under my direction; source changes wait for my review.',
-    'I have a Computer Systems Technology diploma (Software Development) from Mohawk College (2019), not a bachelor’s degree. The posting allows four years of prior related experience in lieu of a degree. My employed software work is Evenica (2018 – Sep 2019), TruckSail (Feb 2020 – Jan 2021), and OutFusion (Feb – Dec 2022), plus the HomeWorld C++ and tooling work since February 2026. I would rather put that record in front of you than overstate it.',
+    'Before HomeWorld was paused (Feb – Dec 2026) I’ve been building HomeWorld, a solo Unreal Engine 5.8 / C++ project. Alongside the game code I built Python tooling and a headless test runner that refuses a false “pass” — it hard-fails on an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries, each with a regression test — and a build wrapper with one machine-wide queue so parallel jobs can’t collide. I also use Git, compilation toolchains, and both Windows and Linux as host systems. Some HomeWorld code is written by AI coding agents under my direction; source changes wait for my review.',
+    'I have a Computer Systems Technology diploma (Software Development) from Mohawk College (2019), not a bachelor’s degree. The posting allows four years of prior related experience in lieu of a degree. My employed software work is Evenica (2018 – Sep 2019), TruckSail (Feb 2020 – Jan 2021), and OutFusion (Feb – Dec 2022), plus the HomeWorld C++ and tooling work during Feb – Dec 2026 (paused). I would rather put that record in front of you than overstate it.',
     'I have not worked with ThreadX or vxWorks, FPGA-based systems, MATLAB, or camera, laser, or avionics applications, and I’d expect to learn those on your team.',
   ],
   signoff: 'Thanks for your time — Luke Thompson',
   primaryCta: TOOLS_WRITEUP,
   featured: {
     title: 'HomeWorld — C++ prototyping environment, test and build automation',
-    meta: 'Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python',
+    meta: 'Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python',
     summary:
       'A solo Unreal Engine 5.8 / C++ project with Python tooling built around one rule: a pass has to be proven, not just reported.',
     bullets: [
@@ -73,7 +73,7 @@ export const L3HARRIS_PITCH: Pitch = {
     note: 'Private repository — code walkthrough available on request.',
   },
   other: [TRUCKSAIL, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, EVENICA],
-  resumePath: '/resumes/l3harris.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the L3Harris WESCAM Associate, Embedded Software Developer role.',
 }
 
@@ -88,7 +88,7 @@ export const MARS_PITCH: Pitch = {
   letter: [
     'I’m applying for the Developer, AI & Automation role on the Investment Accelerator Fund team. I’m in Hamilton, legally authorized to work in Canada, available immediately, and can work from 101 College Street three days a week.',
     'The posting is for someone who builds internal tools, automates repetitive work, and uses AI in a practical way, with a foundation in Python, SQL, APIs and Git. That’s the work I’ve been doing this year.',
-    'Since February 2026 I’ve built HomeWorld, a solo Unreal Engine 5.8 / C++ project, with AI coding agents writing much of the code under my direction. The part I own is the tooling and the checks:',
+    'Before HomeWorld was paused (Feb – Dec 2026) I’ve built HomeWorld, a solo Unreal Engine 5.8 / C++ project, with AI coding agents writing much of the code under my direction. The part I own is the tooling and the checks:',
     {
       list: [
         '**A JSON tool bridge:** agents and scripts send a `{command, args}` request and get structured JSON back, and new command modules plug in.',
@@ -103,9 +103,9 @@ export const MARS_PITCH: Pitch = {
   primaryCta: TOOLS_WRITEUP,
   featured: {
     title: 'HomeWorld — Unreal Engine 5.8 / C++ prototyping environment',
-    meta: 'Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python',
+    meta: 'Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python',
     summary:
-      'HomeWorld is a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, in development since February 2026. Some code is written by AI coding agents under my direction; source changes wait for my review.',
+      'HomeWorld is a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, paused after development from Feb – Dec 2026. Some code is written by AI coding agents under my direction; source changes wait for my review.',
     bullets: [
       'Editor automation bridge: a JSON request/response protocol (world info, asset checks, a per-row pass/fail probe) that new command modules plug into.',
       'Headless test runner that hard-fails on an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries, each with a regression test.',
@@ -116,7 +116,7 @@ export const MARS_PITCH: Pitch = {
     note: 'Private repository — code walkthrough available on request.',
   },
   other: [PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/mars.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the MaRS IAF Developer, AI & Automation role.',
 }
 
@@ -156,6 +156,6 @@ export const WONDERBRANDS_PITCH: Pitch = {
     ],
   },
   other: [SHIFT, HOMEWORLD_CPP, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/wonderbrands.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Wonderbrands Fullstack Software Developer role.',
 }

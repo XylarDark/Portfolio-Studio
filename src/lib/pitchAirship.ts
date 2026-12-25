@@ -16,7 +16,7 @@ export const AIRSHIP_PITCH: Pitch = {
   "letterHeading": "Hi Airship team",
   "letter": [
     "I’m applying to join your Unreal 5 tools programming freelance pool.",
-    "Since February I’ve built the tooling behind HomeWorld, my solo UE 5.8 / C++ project. A few examples:",
+    "Before HomeWorld was paused (Feb – Dec 2026), I built the tooling behind HomeWorld, my solo UE 5.8 / C++ project. A few examples:",
     {
       "list": [
         "Python validators in Epic’s Data Validation plugin that check naming, missing references, texture limits, and map ownership on save.",
@@ -35,7 +35,7 @@ export const AIRSHIP_PITCH: Pitch = {
   },
   "featured": {
     "title": "HomeWorld — Unreal Engine 5.8 / C++ prototyping environment",
-    "meta": "Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python",
+    "meta": "Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python",
     "summary": "Unreal Engine 5.8 editor tooling, build automation, and a Blender greybox pipeline, built for HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning.",
     "bullets": [
       "Asset validation on save, a headless test runner that refuses false greens, undoable data-driven placement with a metrics gate, a Blender greybox pipeline, and an editor automation bridge with C++ commandlets.",
@@ -76,7 +76,7 @@ export const AIRSHIP_PITCH: Pitch = {
     },
     ...WORK_HISTORY,
   ],
-  "resumePath": "/resumes/airship.pdf",
+  "resumePath": "/resumes/luke-thompson-ai-tooling.pdf",
   "resumeBlurb": "One-page résumé tailored for the Airship Unreal 5 Tools Programmer pool.",
   showcase: HOMEWORLD_TOOLING_SHOWCASE,
 }

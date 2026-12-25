@@ -43,7 +43,7 @@ export const SIRION_PITCH: Pitch = {
   letterHeading: 'Hi Sirion team',
   letter: [
     'I’m applying for the AI Agent Builder – Junior Engineer role in Toronto. The posting asks for someone who designs agent logic, connects agents to tools and data, tests their reasoning, and measures whether they’re reliable. That’s what I’ve spent this year doing.',
-    'Since February 2026 I’ve built HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, with AI coding agents writing much of the code under my direction. Some examples:',
+    'Before HomeWorld was paused (Feb – Dec 2026) I’ve built HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, with AI coding agents writing much of the code under my direction. Some examples:',
     {
       list: [
         '**A multi-agent workflow:** separate roles for research, design interviews, implementation and testing, with written handoff rules and merge gates. Docs-only changes merge after a passing test; source changes wait for my approval.',
@@ -58,7 +58,7 @@ export const SIRION_PITCH: Pitch = {
   primaryCta: TOOLS_WRITEUP,
   featured: {
     title: 'HomeWorld — AI-agent workflow and verification tooling',
-    meta: 'Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python',
+    meta: 'Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python',
     summary:
       'A private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning built with AI coding agents under my direction. I design the tools and the rules they enforce, and every agent result is checked against real state before it counts.',
     bullets: [
@@ -71,7 +71,7 @@ export const SIRION_PITCH: Pitch = {
     note: 'Private repository — code walkthrough available on request.',
   },
   other: [PORTFOLIO_STUDIO, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/sirion.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Sirion AI Agent Builder – Junior Engineer role.',
 }
 
@@ -94,7 +94,7 @@ export const PAYMENT_SOURCE_PITCH: Pitch = {
   primaryCta: { label: 'Browse Shift’s tests', href: 'https://github.com/XylarDark/ShiftGame/tree/master/src/sim' },
   featured: {
     title: 'HomeWorld — test and verification tooling',
-    meta: 'Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python',
+    meta: 'Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python',
     summary:
       'Test tooling for my solo Unreal Engine 5.8 project, built around one rule: a pass has to be proven, not just reported.',
     bullets: [
@@ -107,7 +107,7 @@ export const PAYMENT_SOURCE_PITCH: Pitch = {
     note: 'Private repository — code walkthrough available on request.',
   },
   other: [SHIFT, PORTFOLIO_STUDIO, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/paymentsource.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Payment Source Software QA Tester role.',
 }
 
@@ -121,7 +121,7 @@ export const CITI_PITCH: Pitch = {
   letterHeading: 'Hi Citi hiring team',
   letter: [
     'I’m applying for the Software Engineer, Design Systems & AI Tooling role in Mississauga. Your team is building a design agent and MCP server and needs people who use AI coding tools every day and also build the harnesses that check what those tools produce. That’s how I’ve worked all year, and Track 3 (Quality, Reliability & Verification) is where I’d start.',
-    'Since February 2026 I’ve built HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, with AI coding agents writing much of the code under my direction. The part I’m proudest of is the verification around them:',
+    'Before HomeWorld was paused (Feb – Dec 2026) I’ve built HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, with AI coding agents writing much of the code under my direction. The part I’m proudest of is the verification around them:',
     {
       list: [
         '**A JSON tool bridge:** agents and scripts send a `{command, args}` request to the editor and get structured JSON back, and new command modules plug in.',
@@ -137,7 +137,7 @@ export const CITI_PITCH: Pitch = {
   primaryCta: TOOLS_WRITEUP,
   featured: {
     title: 'HomeWorld — Unreal Engine 5.8 / C++ prototyping environment',
-    meta: 'Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python',
+    meta: 'Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python',
     summary:
       'A private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning built with AI coding agents under my direction. I build the tools they use and the checks their output has to pass before it counts.',
     bullets: [
@@ -150,6 +150,6 @@ export const CITI_PITCH: Pitch = {
     note: 'Private repository — code walkthrough available on request.',
   },
   other: [PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/citi.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Citi Software Engineer, Design Systems & AI Tooling role.',
 }
