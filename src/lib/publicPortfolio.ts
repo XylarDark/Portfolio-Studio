@@ -2,18 +2,22 @@ import type { Experience } from './types'
 import type { PitchFigure, PitchProject, PitchShowcase } from './pitches'
 import { HOMEWORLD_TOOLING_SHOWCASE } from './toolingShowcase'
 
-/** Public, search-indexable game-dev portfolio at /u/admin/portfolio. */
+/** Public, search-indexable portfolio at /u/admin/portfolio. */
 export const PUBLIC_PORTFOLIO_SLUG = 'admin'
 
-export const PUBLIC_RESUME_PATH = '/resumes/luke-thompson-gamedev.pdf'
-export const PUBLIC_AI_TOOLING_RESUME_PATH = '/resumes/luke-thompson-ai-tooling.pdf'
+export const PUBLIC_RESUME_PATH = '/resumes/luke-thompson-ai-tooling.pdf'
+/** @deprecated Same file as {@link PUBLIC_RESUME_PATH}; kept for import compatibility. */
+export const PUBLIC_AI_TOOLING_RESUME_PATH = PUBLIC_RESUME_PATH
+
+export const PUBLIC_HEADLINE =
+  'Software Engineer — AI Tooling, Developer Productivity & Test Automation'
 
 export const PUBLIC_PORTFOLIO = {
   displayName: 'Luke Thompson',
-  headline: 'Tools Engineer (AI & Games)',
+  headline: PUBLIC_HEADLINE,
   location: 'Hamilton, ON',
   lede:
-    'I design tools, agent harnesses, and gameplay systems. I built and run DreamFlow, my agentic harness, which turns an idea into small, tested changes that match what was meant, with a person keeping the last word. I have also been developing HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning (in development since February 2026), and I shipped Shift, a playable Phaser 3 shop-and-delivery game. Open to remote Unreal and tools work, or hybrid / on-site in the GTA–Hamilton area.',
+    'I build AI tooling and test automation that keeps coding agents honest. I’m developing DreamStead’s DreamFlow so an idea becomes small, tested changes that match what was meant, with a person keeping the last word. I shipped Shift, a playable Phaser 3 shop-and-delivery game, and Portfolio Studio, a public media-résumé product. HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment, is paused (Feb – Dec 2026). Open to remote software engineering roles in AI tooling, developer productivity, and test automation, or hybrid / on-site in the GTA–Hamilton area.',
   githubHref: 'https://github.com/XylarDark',
   githubLabel: 'github.com/XylarDark',
   xHref: 'https://x.com/DreamSteadDev',
@@ -21,19 +25,20 @@ export const PUBLIC_PORTFOLIO = {
   linkedinHref: 'https://www.linkedin.com/in/stevenlthompson1/',
   linkedinLabel: 'LinkedIn',
   contactBlurb:
-    'Hamilton, ON. Open to remote roles, or hybrid / on-site in the GTA–Hamilton area.',
-  resumeBlurb: 'Tools engineer (AI & games) résumé, led by DreamStead’s DreamFlow.',
+    'Hamilton, ON. Open to remote roles in AI tooling, developer productivity, and test automation, or hybrid / on-site in the GTA–Hamilton area.',
+  resumeBlurb:
+    'One-page résumé — Software Engineer, AI Tooling, Developer Productivity & Test Automation.',
   availability: 'Available immediately · Remote · Eastern Time (Toronto)',
   roles:
-    'Open to junior/entry, intermediate, and contract game developer roles — gameplay programming, Unreal/C++, tools, and QA.',
+    'Open to junior, intermediate, and contract roles in AI tooling, developer productivity, test automation, and related software engineering.',
 }
 
 export const PUBLIC_SKILLS: { label: string; value: string }[] = [
-  { label: 'AI & agents', value: 'Agent harnesses, coding agents I direct, test automation, CI' },
-  { label: 'Languages', value: 'C++, C#, TypeScript/JavaScript, Python, HTML/CSS' },
-  { label: 'Game', value: 'Unreal Engine 5.8, Unreal editor tools and plugins, PCG, Phaser 3, Unity' },
-  { label: 'Web & data', value: 'React, Vite, ASP.NET, SQL, REST APIs' },
-  { label: 'Workflow', value: 'Git/GitHub, Visual Studio, editor tooling, playtesting, cross-browser QA' },
+  { label: 'AI & automation', value: 'Coding agents under review, test automation, CI, developer productivity tooling' },
+  { label: 'Languages', value: 'TypeScript/JavaScript, Python, C#, C++, SQL' },
+  { label: 'Web & data', value: 'React, Vite, Supabase/Postgres, REST APIs, ASP.NET' },
+  { label: 'Game & Unreal', value: 'Phaser 3, Unreal Engine 5.8 editor tooling (paused HomeWorld prototype)' },
+  { label: 'Workflow', value: 'Git/GitHub Actions, Visual Studio, cross-browser QA, playtesting' },
 ]
 
 export const HOMEWORLD_FIGURES: PitchFigure[] = [
@@ -81,16 +86,15 @@ export const PUBLIC_PROJECTS: { featured?: boolean; project: PitchProject }[] = 
     featured: true,
     project: {
       title: 'HomeWorld — Unreal Engine 5.8 / C++ prototyping environment',
-      meta: 'Feb 2026 – present · Independent (solo) · Unreal Engine 5.8, C++, Python tools',
+      meta: 'Feb – Dec 2026 (paused) · Independent (solo) · Unreal Engine 5.8, C++, Python tools',
       summary:
-        'HomeWorld is a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, in development since February 2026. The work includes Unreal editor tools and plugins, C++ prototype systems, and Python editor tooling.',
+        'HomeWorld is a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning. Development is paused after Feb – Dec 2026. The work included Unreal editor tools and plugins, C++ prototype systems, and Python editor tooling.',
       bullets: [
         'Automated play-in-editor tests cover the current prototype.',
-        'Built planetoid world systems on a 5 km-radius planet, including a closed-mesh planet shell, PCG scatter, and data-driven zone placement and recipes rather than one-off baked maps.',
-        'Implemented a versioned save system with per-system slices and migrations that refuse unknown newer saves; added C++ and Python tests around saves, a 7-axis sin/virtue system, and playtest beats.',
+        'Built planetoid world systems on a 5 km-radius planet, including a closed-mesh planet shell, PCG scatter, and data-driven zone placement.',
         'Editor tooling, build automation, and a Blender greybox pipeline are on the Tools tab.',
       ],
-      note: 'Private repository — walkthrough available on request.',
+      note: 'Private repository — walkthrough available on request. Project paused.',
       figures: HOMEWORLD_FIGURES,
     },
   },
@@ -126,6 +130,18 @@ export const PUBLIC_PROJECTS: { featured?: boolean; project: PitchProject }[] = 
 /** Résumé experience and education, in the same order as the PDF. */
 export const PUBLIC_EXPERIENCE: Experience[] = [
   {
+    id: 'dreamflow',
+    owner_id: 'public',
+    role: 'Software Engineer — AI Tooling (DreamStead’s DreamFlow)',
+    org: 'DreamStead · Independent · Remote',
+    period: 'Nov 2026 – present',
+    detail:
+      'Building DreamStead’s DreamFlow: small, tested changes that match what was meant, with automatic checks and a person keeping the last word.',
+    sort_order: 0,
+    created_at: '',
+    updated_at: '',
+  },
+  {
     id: 'outfusion',
     owner_id: 'public',
     role: 'Game Developer',
@@ -133,7 +149,7 @@ export const PUBLIC_EXPERIENCE: Experience[] = [
     period: 'Feb 2022 – Dec 2022',
     detail:
       'Implemented game UI/UX from the design docs; integrated and tested game UI art assets across mobile and desktop; validated UX through iterative playtesting. Built and tested C# REST API integrations for player data; partnered on bug verification and release quality.',
-    sort_order: 0,
+    sort_order: 1,
     created_at: '',
     updated_at: '',
   },
@@ -145,7 +161,7 @@ export const PUBLIC_EXPERIENCE: Experience[] = [
     period: 'Feb 2020 – Jan 2021',
     detail:
       'Wrote C++ firmware for truck ECU devices (STM32, CAN bus) with defect finding for reliability; built JS/Bootstrap UIs and optimized SQL. Maintained GitHub workflows; cross-browser QA and password-management security support.',
-    sort_order: 1,
+    sort_order: 2,
     created_at: '',
     updated_at: '',
   },
@@ -157,7 +173,7 @@ export const PUBLIC_EXPERIENCE: Experience[] = [
     period: 'May 2018 – Sep 2019',
     detail:
       'Built and tested software for clients including Andrew Peller, Young’s Market Company and MM Realty International, using T-SQL, C#, Linux, and Laravel (MySQL, PHP, JavaScript/jQuery, Vue.js).',
-    sort_order: 2,
+    sort_order: 3,
     created_at: '',
     updated_at: '',
   },
@@ -168,8 +184,8 @@ export const PUBLIC_EXPERIENCE: Experience[] = [
     org: 'Uber, retail delivery · Hamilton, ON',
     period: 'Jun 2022 – present',
     detail:
-      'Independent schedule while building a game-development portfolio in 2026 (DreamStead’s DreamFlow, HomeWorld, Shift, and Portfolio Studio). Reliable, accurate delivery in fast-paced retail settings; strong customer communication.',
-    sort_order: 3,
+      'Independent schedule while building DreamStead’s DreamFlow, HomeWorld (paused), Shift, and Portfolio Studio. Reliable, accurate delivery in fast-paced retail settings; strong customer communication.',
+    sort_order: 4,
     created_at: '',
     updated_at: '',
   },
@@ -180,7 +196,7 @@ export const PUBLIC_EXPERIENCE: Experience[] = [
     org: 'Mohawk College · Hamilton, ON',
     period: '2019',
     detail: 'Valid Ontario Class G licence. Open to remote, or hybrid / on-site in the GTA–Hamilton area.',
-    sort_order: 4,
+    sort_order: 5,
     created_at: '',
     updated_at: '',
   },
@@ -209,4 +225,3 @@ export function parsePortfolioTab(search: string, hash: string): PortfolioTabId 
   }
   return 'overview'
 }
-

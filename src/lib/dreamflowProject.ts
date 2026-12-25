@@ -6,6 +6,9 @@ import type { PitchFigure, PitchProject } from './pitches'
 export const DREAMFLOW_ONE_LINER =
   'DreamStead’s DreamFlow keeps coding agents honest: small, tested changes that match what was meant, with a person keeping the last word.'
 
+/** Short reference for employer pitch letters (marketing-only). */
+export const DREAMFLOW_LETTER_REFERENCE = `${DREAMFLOW_ONE_LINER} Learn more at https://dreamstead.ca/.`
+
 export const DREAMFLOW_DEMO_PLACEHOLDER = {
   status: 'not-recorded' as const,
   title: 'Two-minute demo',

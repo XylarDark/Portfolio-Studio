@@ -87,7 +87,7 @@ export type Pitch = {
   /** Work title (works.title) to move to the front of the work list. */
   featuredWorkTitle?: string
   other: PitchProject[]
-  /** Path under public/, e.g. /resumes/artofplay.pdf */
+  /** Path under public/, e.g. /resumes/luke-thompson-ai-tooling.pdf */
   resumePath: string
   resumeBlurb: string
   /** Optional long-form section (e.g. a tools write-up) shown after the pitch. */
@@ -186,14 +186,14 @@ export const PITCHES: Pitch[] = [
       },
       {
         title: 'HomeWorld',
-        meta: 'Feb 2026 – present · Solo · Unreal Engine 5.8, C++',
+        meta: 'Feb – Dec 2026 (paused) · Solo · Unreal Engine 5.8, C++',
         summary:
           'A private Unreal Engine 5.8 / C++ prototyping environment for a planned game, with data-driven world systems, a versioned save system, migrations, and tests.',
         note: 'Private repository — available on request.',
       },
       ...WORK_HISTORY,
     ],
-    resumePath: '/resumes/artofplay.pdf',
+    resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
     resumeBlurb: 'One-page résumé tailored for the Art of Play HTML5 (Phaser) role.',
   },
   AIRSHIP_PITCH,

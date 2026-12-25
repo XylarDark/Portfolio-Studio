@@ -15,7 +15,6 @@ import {
   PUBLIC_PORTFOLIO_SLUG,
   PUBLIC_PROJECTS,
   PUBLIC_RESUME_PATH,
-  PUBLIC_AI_TOOLING_RESUME_PATH,
   PUBLIC_SKILLS,
   PUBLIC_TOOLING_SHOWCASE,
   parsePortfolioTab,
@@ -92,11 +91,9 @@ function HireDreamSteadBlock() {
 
 function OverviewIntro({
   resumeUrl,
-  aiToolingResumeUrl,
   onOpenTab,
 }: {
   resumeUrl: string
-  aiToolingResumeUrl: string
   onOpenTab: (tab: PortfolioTabId) => void
 }) {
   return (
@@ -115,9 +112,6 @@ function OverviewIntro({
         </button>
         <a className="cta ghost" href={resumeUrl} download target="_blank" rel="noreferrer">
           Download résumé
-        </a>
-        <a className="cta ghost" href={aiToolingResumeUrl} download target="_blank" rel="noreferrer">
-          Download AI tooling résumé
         </a>
         <CtaLink
           link={{ label: 'Play Shift', href: 'https://xylardark.github.io/ShiftGame/' }}
@@ -208,11 +202,9 @@ function ExperiencePanel() {
 
 function ResumePanel({
   resumeUrl,
-  aiToolingResumeUrl,
   onView,
 }: {
   resumeUrl: string
-  aiToolingResumeUrl: string
   onView: () => void
 }) {
   return (
@@ -227,9 +219,6 @@ function ResumePanel({
         </button>
         <a className="cta ghost" href={resumeUrl} download target="_blank" rel="noreferrer">
           Download résumé (PDF)
-        </a>
-        <a className="cta ghost" href={aiToolingResumeUrl} download target="_blank" rel="noreferrer">
-          Download AI tooling résumé (PDF)
         </a>
         <a className="cta ghost" href={PUBLIC_PORTFOLIO.githubHref} target="_blank" rel="noreferrer">
           GitHub
@@ -258,12 +247,10 @@ function ResumePanel({
 
 function ContactPanel({
   resumeUrl,
-  aiToolingResumeUrl,
   ownerId,
   ownerName,
 }: {
   resumeUrl: string
-  aiToolingResumeUrl: string
   ownerId: string
   ownerName: string
 }) {
@@ -300,9 +287,6 @@ function ContactPanel({
         <a className="cta ghost" href={resumeUrl} download target="_blank" rel="noreferrer">
           Download résumé (PDF)
         </a>
-        <a className="cta ghost" href={aiToolingResumeUrl} download target="_blank" rel="noreferrer">
-          Download AI tooling résumé (PDF)
-        </a>
       </div>
       <div className="public-contact-form">
         <ContactForm ownerId={ownerId} ownerName={ownerName} variant="panel" />
@@ -323,7 +307,6 @@ export function PublicPortfolioPage() {
 
   const allowed = slug === PUBLIC_PORTFOLIO_SLUG
   const resumeUrl = withBase(PUBLIC_RESUME_PATH)
-  const aiToolingResumeUrl = withBase(PUBLIC_AI_TOOLING_RESUME_PATH)
   const tab = parsePortfolioTab(location.search, location.hash)
 
   function openTab(next: PortfolioTabId, replace = true) {
@@ -342,7 +325,7 @@ export function PublicPortfolioPage() {
     if (meta) {
       meta.setAttribute(
         'content',
-        'Tools engineer (AI & games) portfolio for Luke Thompson: DreamFlow, an agentic harness he built and runs; HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning; and Shift, a playable Phaser game.',
+        'Software engineer portfolio for Luke Thompson — AI tooling, developer productivity, and test automation: DreamStead’s DreamFlow, Shift, Portfolio Studio, and paused HomeWorld prototype work.',
       )
     }
     return () => {
@@ -518,7 +501,7 @@ export function PublicPortfolioPage() {
             aria-label="Introduction"
           >
             <div className="public-hero-top">
-              <OverviewIntro resumeUrl={resumeUrl} aiToolingResumeUrl={aiToolingResumeUrl} onOpenTab={openTab} />
+              <OverviewIntro resumeUrl={resumeUrl} onOpenTab={openTab} />
               {hero ? (
                 <div className="hero-media public-hero-media">
                   <img
@@ -555,13 +538,13 @@ export function PublicPortfolioPage() {
 
         {tab === 'resume' ? (
           <div role="tabpanel" id="panel-resume" aria-labelledby="tab-resume" className="section public-tab-wrap">
-            <ResumePanel resumeUrl={resumeUrl} aiToolingResumeUrl={aiToolingResumeUrl} onView={openResume} />
+            <ResumePanel resumeUrl={resumeUrl} onView={openResume} />
           </div>
         ) : null}
 
         {tab === 'contact' ? (
           <div role="tabpanel" id="panel-contact" aria-labelledby="tab-contact" className="section public-tab-wrap">
-            <ContactPanel resumeUrl={resumeUrl} aiToolingResumeUrl={aiToolingResumeUrl} ownerId={profile.id} ownerName={brand} />
+            <ContactPanel resumeUrl={resumeUrl} ownerId={profile.id} ownerName={brand} />
           </div>
         ) : null}
         </div>

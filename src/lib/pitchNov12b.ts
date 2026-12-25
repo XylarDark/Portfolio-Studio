@@ -36,9 +36,9 @@ const PORTFOLIO_STUDIO: PitchProject = {
 
 const HOMEWORLD_TOOLS: PitchProject = {
   title: 'HomeWorld — Unreal Engine 5.8 / C++ prototyping environment',
-  meta: 'Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python',
+  meta: 'Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python',
   summary:
-    'HomeWorld is a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, in development since February 2026. Some code is written by AI coding agents under my direction; source changes wait for my review.',
+    'HomeWorld is a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, paused after development from Feb – Dec 2026. Some code is written by AI coding agents under my direction; source changes wait for my review.',
   bullets: [
     'Editor automation bridge: a JSON request/response protocol (world info, asset checks, a per-row pass/fail probe) that new command modules plug into.',
     'Headless test runner that hard-fails on an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries, each with a regression test.',
@@ -51,7 +51,7 @@ const HOMEWORLD_TOOLS: PitchProject = {
 
 const HOMEWORLD_CPP: PitchProject = {
   title: 'HomeWorld — C++ prototyping environment, test and build automation',
-  meta: 'Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python',
+  meta: 'Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python',
   summary:
     'A solo Unreal Engine 5.8 / C++ project. Alongside the game code I built Python tooling, a headless test runner that refuses false passes, and a build wrapper with a machine-wide queue. Some code is written by AI coding agents under my direction; source changes wait for my review.',
   note: 'Private repository — code walkthrough available on request.',
@@ -68,7 +68,7 @@ export const VERTMIX_PITCH: Pitch = {
   letter: [
     'I’m applying for the Junior Software Developer role. I’m in Hamilton, legally authorized to work in Canada, and available immediately. Remote-first work from anywhere in Canada is a good fit for me.',
     'The posting is for someone who will build TypeScript, Next.js and React applications, Python and Node APIs, AI-powered automations, and internal developer tooling. Personal projects count, and years of experience matter less than being able to learn and ship. That matches the work I’ve been doing this year.',
-    'Since February 2026 I’ve built HomeWorld, a solo Unreal Engine 5.8 / C++ project, with AI coding agents writing much of the code under my direction. The part I own is the tooling and the checks: a JSON tool bridge where agents send a `{command, args}` request and get structured JSON back; a headless test runner that hard-fails on an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries, each with a regression test; and written merge gates so a claim is not treated as done until it has evidence. I also shipped Portfolio Studio, this React/TypeScript site with a Supabase (Postgres) backend, pull requests I review, headless-Chrome checks, and GitHub Actions on each merge. Shift, a TypeScript browser game, has 83 Vitest test files in its public repo.',
+    'Before HomeWorld was paused (Feb – Dec 2026) I’ve built HomeWorld, a solo Unreal Engine 5.8 / C++ project, with AI coding agents writing much of the code under my direction. The part I own is the tooling and the checks: a JSON tool bridge where agents send a `{command, args}` request and get structured JSON back; a headless test runner that hard-fails on an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries, each with a regression test; and written merge gates so a claim is not treated as done until it has evidence. I also shipped Portfolio Studio, this React/TypeScript site with a Supabase (Postgres) backend, pull requests I review, headless-Chrome checks, and GitHub Actions on each merge. Shift, a TypeScript browser game, has 83 Vitest test files in its public repo.',
     'I have a Computer Systems Technology diploma (Software Development) from Mohawk College (2019), and earlier professional work in JavaScript, SQL, C#, Python, and C++ at OutFusion, TruckSail and Evenica.',
     'I have not shipped a production Next.js app (Portfolio Studio and Shift use Vite), and I have not used Azure, AWS or GCP in production. I would expect to learn those on your team.',
   ],
@@ -76,7 +76,7 @@ export const VERTMIX_PITCH: Pitch = {
   primaryCta: TOOLS_WRITEUP,
   featured: HOMEWORLD_TOOLS,
   other: [PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/vertmix.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Vertmix Junior Software Developer role.',
 }
 
@@ -90,7 +90,7 @@ export const ROSE_ROCKET_PITCH: Pitch = {
   letterHeading: 'Hi Rose Rocket hiring team',
   letter: [
     'I’m applying for the Junior Software Engineer role. I’m in Hamilton, legally authorized to work in Canada, available immediately, and can work from the downtown Toronto office on Mondays, Tuesdays and Thursdays.',
-    'The posting asks for someone who already builds with AI coding agents, can show a project where an agent wrote most of the code, and can explain how they planned the work, checked the output, and what they changed. That is the way I have been building HomeWorld since February 2026.',
+    'The posting asks for someone who already builds with AI coding agents, can show a project where an agent wrote most of the code, and can explain how they planned the work, checked the output, and what they changed. That is the way I have been building HomeWorld during Feb – Dec 2026 (paused).',
     'HomeWorld is a solo Unreal Engine 5.8 / C++ project. Agents write much of the code under my direction. I planned the work as a multi-agent workflow with written handoff rules, and I check output with tools I built: a JSON `{command, args}` bridge that returns structured results from the editor; a headless test runner that hard-fails on an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries, each with a regression test; and merge gates so a claim is not done until it has evidence. Source changes wait for my review. I also shipped Portfolio Studio in React, TypeScript and Postgres (Supabase), through pull requests I review, with GitHub Actions and headless-Chrome checks.',
     'I have a Computer Systems Technology diploma (Software Development) from Mohawk College (2019), not a bachelor’s degree in computer or software engineering. I would rather put that on the table than leave it implicit. I also have not used NestJS, AWS, Docker or Kubernetes in production; I would expect to learn that stack on your team.',
   ],
@@ -98,7 +98,7 @@ export const ROSE_ROCKET_PITCH: Pitch = {
   primaryCta: TOOLS_WRITEUP,
   featured: HOMEWORLD_TOOLS,
   other: [PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/roserocket.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Rose Rocket Junior Software Engineer role.',
 }
 
@@ -120,7 +120,7 @@ export const POINTCLICKCARE_PITCH: Pitch = {
   primaryCta: TOOLS_WRITEUP,
   featured: HOMEWORLD_TOOLS,
   other: [PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/pointclickcare.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the PointClickCare Junior Site Reliability Engineer role.',
 }
 
@@ -134,7 +134,7 @@ export const ZYNGA_PITCH: Pitch = {
   letterHeading: 'Hi Zynga hiring team',
   letter: [
     'I’m applying for the Software Developer 1 role on the Ad Tech team in Toronto. I’m in Hamilton, legally authorized to work in Canada, available immediately, and can commute to Toronto.',
-    'The posting asks for 1–2 years of software development in Java or C# / C++, basic SQL, CS fundamentals, and comfort using AI and agentic development to ship software. I have professional C# (OutFusion, Evenica) and C++ (TruckSail, and HomeWorld since February 2026), plus SQL in production web work at TruckSail and Evenica.',
+    'The posting asks for 1–2 years of software development in Java or C# / C++, basic SQL, CS fundamentals, and comfort using AI and agentic development to ship software. I have professional C# (OutFusion, Evenica) and C++ (TruckSail, and HomeWorld during Feb – Dec 2026 (paused)), plus SQL in production web work at TruckSail and Evenica.',
     'I want to be clear that this role is Ad Tech platform work, not a gameplay role, and I don’t have advertising-technology experience. What I can bring is C# and C++ development, tests, and the way I already use AI coding agents: they write much of the HomeWorld code under my direction, and I built a JSON tool bridge and a headless test runner that hard-fails on fake passes before a change is treated as done.',
     'I have a Computer Systems Technology diploma (Software Development) from Mohawk College (2019), which I take as the posting’s “related technical discipline (or equivalent)”, not a bachelor’s in computer science. I have not built mobile SDKs, Unity, Swift or Kotlin, or AWS ad-tech systems, and I would expect to learn those on your team.',
   ],
@@ -145,7 +145,7 @@ export const ZYNGA_PITCH: Pitch = {
   },
   featured: HOMEWORLD_CPP,
   other: [PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/zynga.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Zynga Software Developer 1 (Ad Tech) role.',
 }
 
@@ -170,7 +170,7 @@ export const PRICELINE_PITCH: Pitch = {
   },
   featured: PORTFOLIO_STUDIO,
   other: [SHIFT, HOMEWORLD_TOOLS, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/priceline.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Priceline Associate Software Developer role.',
 }
 
@@ -195,6 +195,6 @@ export const APPLIED_SYSTEMS_PITCH: Pitch = {
   },
   featured: PORTFOLIO_STUDIO,
   other: [SHIFT, HOMEWORLD_TOOLS, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/appliedsystems.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Applied Systems Associate Software Engineer role.',
 }

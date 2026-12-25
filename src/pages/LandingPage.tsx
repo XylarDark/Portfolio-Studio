@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import './LandingPage.css'
+import { PUBLIC_RESUME_PATH } from '../lib/publicPortfolio'
 import { absoluteAppUrl, withBase } from '../lib/urls'
 
 export function LandingPage() {
@@ -110,7 +111,7 @@ export function LandingPage() {
 
       <footer className="landing-section">
         <p>
-          <a href={withBase('/resumes/luke-thompson-gamedev.pdf')} target="_blank" rel="noreferrer">
+          <a href={withBase(PUBLIC_RESUME_PATH)} target="_blank" rel="noreferrer">
             Luke Thompson résumé (PDF)
           </a>
         </p>

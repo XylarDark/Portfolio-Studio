@@ -9,13 +9,13 @@ the public site’s source stays here.
 
 - The studio app, landing page, and invite/studio routes
 - The public portfolio at `/u/admin/portfolio`
-- Public résumé: `public/resumes/luke-thompson-gamedev.pdf`
+- Public résumé: `public/resumes/luke-thompson-ai-tooling.pdf` (marketing-only, single canonical PDF)
 
 ## What is unlisted but operational
 
-Employer pitch pages at `/u/admin/<company>` and the tailored resume PDFs
-they link to (`/resumes/<company>.pdf`) must keep working so employers can
-open a direct link. They are **not** linked from the public portfolio nav.
+Employer pitch pages at `/u/admin/<company>` link to the same canonical
+résumé PDF (`/resumes/luke-thompson-ai-tooling.pdf`). They are **not**
+linked from the public portfolio nav.
 Each pitch page sets `noindex, nofollow`, and `public/robots.txt` disallows
 `/u/admin/*` except `/u/admin/portfolio`.
 

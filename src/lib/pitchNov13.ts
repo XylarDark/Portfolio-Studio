@@ -1,4 +1,5 @@
 import type { Pitch, PitchLink, PitchProject } from './pitches'
+import { DREAMFLOW_PROJECT } from './dreamflowProject'
 import { EVENICA, OUTFUSION, TRUCKSAIL } from './pitchWork'
 
 /**
@@ -33,25 +34,11 @@ const PORTFOLIO_STUDIO: PitchProject = {
   ],
 }
 
-const DREAMSTEAD: PitchProject = {
-  title: 'DreamFlow — agentic dev harness I built and run',
-  meta: 'Nov 2026 – present · Independent (solo) · Python',
-  summary:
-    'DreamFlow is an agentic development harness I built and run for my own work. It is not a product for sale. Ideas become small pull requests. Tests are written first and must fail before the code is written. A change merges only when CI passes. I treat model output as a guess, never as proof.',
-  bullets: [
-    'I use it on my own codebase: each change is a small pull request, with tests frozen before the code is written, and a CI gate before merge.',
-    'I built it to direct coding agents without taking “done” at their word. The harness is how I work, not something a client installs.',
-    'A walkthrough is available on request. There is no public repository.',
-  ],
-  links: [TOOLS_WRITEUP],
-  note: 'Private repository — walkthrough available on request.',
-}
-
 const HOMEWORLD_TOOLS: PitchProject = {
   title: 'HomeWorld — Unreal Engine 5.8 / C++ prototyping environment',
-  meta: 'Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python',
+  meta: 'Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python',
   summary:
-    'HomeWorld is a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, in development since February 2026. Some code is written by AI coding agents under my direction; source changes wait for my review.',
+    'HomeWorld is a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, paused after development from Feb – Dec 2026. Some code is written by AI coding agents under my direction; source changes wait for my review.',
   bullets: [
     'Editor automation bridge: a JSON request/response protocol (world info, asset checks, a per-row pass/fail probe) that new command modules plug into.',
     'Headless test runner that hard-fails on an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries, each with a regression test.',
@@ -71,14 +58,14 @@ export const AFFIRM_PITCH: Pitch = {
   letterHeading: 'Hi Affirm hiring team',
   letter: [
     'I’m applying for the Software Engineer I, Backend (Continuous Delivery) role on the Developer Productivity team (remote Canada). I’m in Hamilton, Ontario, legally authorized to work in Canada without sponsorship, and available immediately.',
-    'The posting is about making the path from a laptop to production safer and less manual: CI/CD, test automation, release workflows, and guardrails in an AI-enhanced development lifecycle. That is the kind of work I already do on my own projects. On HomeWorld I built a headless test runner that hard-fails on a false “done” (an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries), each with a regression test, and a build wrapper with one machine-wide queue so parallel agents can’t collide. I built and run DreamFlow: every change is a small pull request, tests are written first and must fail before the code is written, and CI must pass before a change merges. I write tests in Python and TypeScript, and I use GitHub Actions.',
+    'The posting is about making the path from a laptop to production safer and less manual: CI/CD, test automation, release workflows, and guardrails in an AI-enhanced development lifecycle. That is the kind of work I already do on my own projects. On HomeWorld I built a headless test runner that hard-fails on a false “done” (an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries), each with a regression test, and a build wrapper with one machine-wide queue so parallel agents can’t collide. DreamStead’s DreamFlow keeps coding agents honest: small, tested changes that match what was meant, with a person keeping the last word. Learn more at https://dreamstead.ca/. I write tests in Python and TypeScript, and I use GitHub Actions.',
     'I want to be clear about gaps. I have not designed or launched backend systems at Affirm’s scale. I have not used Kotlin. I have not used AWS or Kubernetes in production. My production web and data work is C#, JavaScript, Python, SQL, MySQL and SQL Server from employed roles at OutFusion, TruckSail and Evenica, plus React and GitHub Actions on Portfolio Studio. I would expect to learn your stack, and the continuous-delivery platform, on the team.',
   ],
   signoff: 'Thanks for your time — Luke Thompson',
   primaryCta: TOOLS_WRITEUP,
-  featured: DREAMSTEAD,
+  featured: DREAMFLOW_PROJECT,
   other: [HOMEWORLD_TOOLS, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/affirm.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Affirm Software Engineer I, Backend (Continuous Delivery) role.',
 }
 
@@ -92,14 +79,14 @@ export const DATAVISOR_PITCH: Pitch = {
   letterHeading: 'Hi DataVisor hiring team',
   letter: [
     'I’m applying for the Infrastructure Engineer, Junior / New Grad role (remote, Toronto / Canada). I’m in Hamilton, Ontario, legally authorized to work in Canada without sponsorship, and available immediately.',
-    'The posting splits time between operating infrastructure and writing code: automation, internal tools, CI/CD, and Python (or Go, Java or Bash). The part I can already show is the tooling. On HomeWorld I built a headless test runner that hard-fails on a false “done,” and a build wrapper with one machine-wide queue so parallel agents can’t collide. I built and run DreamFlow: every change is a small pull request, tests are written first and must fail before the code is written, and CI must pass before a change merges. I write Python and TypeScript, use Git and GitHub Actions, and worked on Linux at Evenica.',
+    'The posting splits time between operating infrastructure and writing code: automation, internal tools, CI/CD, and Python (or Go, Java or Bash). The part I can already show is the tooling. On HomeWorld I built a headless test runner that hard-fails on a false “done,” and a build wrapper with one machine-wide queue so parallel agents can’t collide. DreamStead’s DreamFlow keeps coding agents honest: small, tested changes that match what was meant, with a person keeping the last word. Learn more at https://dreamstead.ca/. I write Python and TypeScript, use Git and GitHub Actions, and worked on Linux at Evenica.',
     'I want to be clear about gaps. I have a Computer Systems Technology diploma (Software Development) from Mohawk College (2019), not a bachelor’s in computer science, computer engineering, or electrical engineering. I have not used Kubernetes, Helm, Terraform, or AWS in production, and I have not been on a production on-call rotation. I would expect to learn those on the team, including joining on-call once I was ramped up.',
   ],
   signoff: 'Thanks for your time — Luke Thompson',
   primaryCta: TOOLS_WRITEUP,
-  featured: DREAMSTEAD,
+  featured: DREAMFLOW_PROJECT,
   other: [HOMEWORLD_TOOLS, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/datavisor.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the DataVisor Junior Infrastructure Engineer role.',
 }
 
@@ -118,8 +105,8 @@ export const FABLE_PITCH: Pitch = {
   ],
   signoff: 'Thanks for your time — Luke Thompson',
   primaryCta: TOOLS_WRITEUP,
-  featured: DREAMSTEAD,
-  other: [DREAMSTEAD, HOMEWORLD_TOOLS, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/fable.pdf',
+  featured: DREAMFLOW_PROJECT,
+  other: [DREAMFLOW_PROJECT, HOMEWORLD_TOOLS, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Fable Software Engineer (4-month contract) role.',
 }

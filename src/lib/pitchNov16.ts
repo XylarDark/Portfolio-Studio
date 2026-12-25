@@ -1,4 +1,5 @@
 import type { Pitch, PitchLink, PitchProject } from './pitches'
+import { DREAMFLOW_PROJECT } from './dreamflowProject'
 import { EVENICA, OUTFUSION, TRUCKSAIL } from './pitchWork'
 import { HOMEWORLD_FIGURES } from './publicPortfolio'
 
@@ -36,25 +37,11 @@ const PORTFOLIO_STUDIO: PitchProject = {
   ],
 }
 
-const DREAMSTEAD: PitchProject = {
-  title: 'DreamFlow — agentic dev harness I built and run',
-  meta: 'Nov 2026 – present · Independent (solo) · Python',
-  summary:
-    'DreamFlow is an agentic development harness I built and run for my own work. It is not a product for sale. Ideas become small pull requests. Tests are written first and must fail before the code is written. A change merges only when CI passes. I treat model output as a guess, never as proof.',
-  bullets: [
-    'I use it on my own codebase: each change is a small pull request, with tests frozen before the code is written, and a CI gate before merge.',
-    'I built it to direct coding agents without taking “done” at their word. The harness is how I work, not something a client installs.',
-    'A walkthrough is available on request. There is no public repository.',
-  ],
-  links: [TOOLS_WRITEUP],
-  note: 'Private repository — walkthrough available on request.',
-}
-
 const HOMEWORLD_TOOLS: PitchProject = {
   title: 'HomeWorld — Unreal Engine 5.8 / C++ prototyping environment',
-  meta: 'Feb 2026 – present · Independent (solo) · UE 5.8, C++, Python',
+  meta: 'Feb – Dec 2026 (paused) · Independent (solo) · UE 5.8, C++, Python',
   summary:
-    'HomeWorld is a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, in development since February 2026. Some code is written by AI coding agents under my direction; source changes wait for my review.',
+    'HomeWorld is a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, paused after development from Feb – Dec 2026. Some code is written by AI coding agents under my direction; source changes wait for my review.',
   bullets: [
     'Editor automation bridge: a JSON request/response protocol (world info, asset checks, a per-row pass/fail probe) that new command modules plug into.',
     'Headless test runner that hard-fails on an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries, each with a regression test.',
@@ -67,9 +54,9 @@ const HOMEWORLD_TOOLS: PitchProject = {
 
 const HOMEWORLD_GAME: PitchProject = {
   title: 'HomeWorld — Unreal Engine 5.8 / C++ prototyping environment',
-  meta: 'Feb 2026 – present · Independent (solo) · Unreal Engine 5.8, C++, Python tools',
+  meta: 'Feb – Dec 2026 (paused) · Independent (solo) · Unreal Engine 5.8, C++, Python tools',
   summary:
-    'A private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, in development since February 2026, including Unreal editor tools and plugins.',
+    'A private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, paused after development from Feb – Dec 2026, including Unreal editor tools and plugins.',
   bullets: [
     'Automated play-in-editor tests cover the current prototype.',
     'Planetoid systems use a 5 km-radius closed-mesh shell, PCG scatter, and data-driven zone placement.',
@@ -97,14 +84,14 @@ export const THATGAMECOMPANY_PITCH: Pitch = {
   letterHeading: 'Hi thatgamecompany hiring team',
   letter: [
     'I’m applying for the Build Engineer (Associate to Mid-Level) role. I’m in Hamilton, Ontario, legally authorized to work in Canada without sponsorship, and available immediately. I can work to 10 am–5 pm Pacific (1 pm–8 pm Eastern).',
-    'The posting is about maintaining the app build and release process across mobile, consoles, and PC, improving CI, writing tools for other teams, and helping with rapid testing — with a C++ background and Python automation. That is close to how I already work. On HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, I built a headless test runner that hard-fails on a false “done” (an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries), each with a regression test, and a build wrapper with one machine-wide queue so parallel agents can’t collide. I built and run DreamFlow: every change is a small pull request, tests are written first and must fail before the code is written, and CI must pass before a change merges. I write Python and C++, use Git and GitHub Actions, and I treat agent output as untrusted until tests and a review say otherwise. At TruckSail I wrote C++ firmware for truck ECU devices (STM32, CAN bus).',
+    'The posting is about maintaining the app build and release process across mobile, consoles, and PC, improving CI, writing tools for other teams, and helping with rapid testing — with a C++ background and Python automation. That is close to how I already work. On HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning, I built a headless test runner that hard-fails on a false “done” (an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries), each with a regression test, and a build wrapper with one machine-wide queue so parallel agents can’t collide. DreamStead’s DreamFlow keeps coding agents honest: small, tested changes that match what was meant, with a person keeping the last word. Learn more at https://dreamstead.ca/. I write Python and C++, use Git and GitHub Actions, and I treat agent output as untrusted until tests and a review say otherwise. At TruckSail I wrote C++ firmware for truck ECU devices (STM32, CAN bus).',
     'I want to be clear about gaps and about work authorization. I have not used Perforce or Jenkins as part of a job, and I have not managed Google Play or App Store releases or Ansible provisioning. I would expect to learn your source control, CI, and storefront process on the team. I am authorized to work in Canada without sponsorship. I am not authorized to work in the United States, and I would need authorization if this role can only be hired as US employment. The posting body says “Remote US & Canada,” while the Ashby location field is “Remote - US” and the posting footer says applicants must be authorized to work for any employer in the U.S.',
   ],
   signoff: 'Thanks for your time — Luke Thompson',
   primaryCta: TOOLS_WRITEUP,
   featured: HOMEWORLD_TOOLS,
-  other: [DREAMSTEAD, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/thatgamecompany.pdf',
+  other: [DREAMFLOW_PROJECT, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the thatgamecompany Build Engineer role.',
 }
 
@@ -118,14 +105,14 @@ export const PROVIDIUS_PITCH: Pitch = {
   letterHeading: 'Hi Providius hiring team',
   letter: [
     'I’m applying for the Software Engineer, Test role (on-site, Hamilton). I live in Hamilton, Ontario, I am legally authorized to work in Canada without sponsorship, and I am available immediately.',
-    'The posting is a hands-on engineering role: writing automated tests, building reusable fixtures and mocks, adding CI smoke checks, investigating failures across application and environment, and testing REST APIs. That is close to how I already work. I write tests in Python (pytest on HomeWorld) and TypeScript (83 Vitest test files on Shift). On HomeWorld I built a headless test runner that hard-fails on a false “done” (an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries), each with a regression test. I built and run DreamFlow: every change is a small pull request, tests are written first and must fail before the code is written, and CI must pass before a change merges. In employed roles I did QA testing of client software at Evenica (including Linux), tested C# REST integrations for player data at OutFusion, and did cross-browser QA and defect finding on C++ ECU firmware at TruckSail.',
+    'The posting is a hands-on engineering role: writing automated tests, building reusable fixtures and mocks, adding CI smoke checks, investigating failures across application and environment, and testing REST APIs. That is close to how I already work. I write tests in Python (pytest on HomeWorld) and TypeScript (83 Vitest test files on Shift). On HomeWorld I built a headless test runner that hard-fails on a false “done” (an unreadable report, the wrong engine, zero tests run, a stale report, or stale binaries), each with a regression test. DreamStead’s DreamFlow keeps coding agents honest: small, tested changes that match what was meant, with a person keeping the last word. Learn more at https://dreamstead.ca/. In employed roles I did QA testing of client software at Evenica (including Linux), tested C# REST integrations for player data at OutFusion, and did cross-browser QA and defect finding on C++ ECU firmware at TruckSail.',
     'I want to be clear about gaps. I have not used Playwright, Cypress, or JUnit in a formal test-automation role. I have not built Linux/Docker test labs around captured network traffic, syslog, SNMP, or TimescaleDB, and I have not done formal performance or soak testing as a job. I would expect to learn Providius’s product, fixtures, and toolchain on the team.',
   ],
   signoff: 'Thanks for your time — Luke Thompson',
   primaryCta: TOOLS_WRITEUP,
   featured: HOMEWORLD_TOOLS,
-  other: [DREAMSTEAD, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/providius.pdf',
+  other: [DREAMFLOW_PROJECT, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Providius Software Engineer, Test role.',
 }
 
@@ -139,14 +126,14 @@ export const SADSERVERS_PITCH: Pitch = {
   letterHeading: 'Hi SadServers hiring team',
   letter: [
     'I’m applying for the SRE AI Developer role (remote Canada, part-time or contract), as advertised in the November 2026 Hacker News hiring thread. I’m in Hamilton, Ontario, legally authorized to work in Canada without sponsorship, and available immediately.',
-    'You’re looking for a software engineer to develop the part of SadServers that companies use to evaluate and train SRE AI agents, including work like the SREBattle benchmark, on a stack of Django REST, Python runners, and Node/React/Vite. The closest work I can show is the verification tooling I already build around coding agents. I built and run DreamFlow: every change is a small pull request, tests are written first and must fail before the code is written, and CI must pass before a change merges. On HomeWorld I built a headless test runner that hard-fails on a false “done,” so a pass has to be a real pass. I write Python and TypeScript. Portfolio Studio is a shipped React/TypeScript/Vite site, and Shift is a shipped Vite/TypeScript game with 83 Vitest test files.',
+    'You’re looking for a software engineer to develop the part of SadServers that companies use to evaluate and train SRE AI agents, including work like the SREBattle benchmark, on a stack of Django REST, Python runners, and Node/React/Vite. The closest work I can show is the verification tooling I already build around coding agents. DreamStead’s DreamFlow keeps coding agents honest: small, tested changes that match what was meant, with a person keeping the last word. Learn more at https://dreamstead.ca/. On HomeWorld I built a headless test runner that hard-fails on a false “done,” so a pass has to be a real pass. I write Python and TypeScript. Portfolio Studio is a shipped React/TypeScript/Vite site, and Shift is a shipped Vite/TypeScript game with 83 Vitest test files.',
     'I want to be clear about gaps. I have not used Django REST as part of a job, and I have not built a production Linux/SRE training platform or a VM-challenge product. I would expect to learn your stack, runners, and customer workflow on the contract. I’m glad the process is a video call and a paid mini-project; I would be happy to do both.',
   ],
   signoff: 'Thanks for your time — Luke Thompson',
   primaryCta: TOOLS_WRITEUP,
-  featured: DREAMSTEAD,
+  featured: DREAMFLOW_PROJECT,
   other: [HOMEWORLD_TOOLS, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/sadservers.pdf',
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the SadServers SRE AI Developer role.',
 }
 
@@ -166,8 +153,8 @@ export const GASTRONOMOUS_PITCH: Pitch = {
   signoff: 'Thanks for your time — Luke Thompson',
   primaryCta: TOOLS_WRITEUP,
   featured: TRUCKSAIL_FEATURED,
-  other: [HOMEWORLD_TOOLS, DREAMSTEAD, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, EVENICA],
-  resumePath: '/resumes/gastronomous.pdf',
+  other: [HOMEWORLD_TOOLS, DREAMFLOW_PROJECT, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, EVENICA],
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Gastronomous Robotics Software Developer (Embedded) role.',
 }
 
@@ -181,14 +168,14 @@ export const MERCOR_PITCH: Pitch = {
   letterHeading: 'Hi Mercor hiring team',
   letter: [
     'I’m applying for the Application Users — Unreal Engine on Windows — Generalist contract. I’m in Hamilton, Ontario, available immediately, and I can work as an independent contractor.',
-    'The posting wants people who already have Unreal Engine installed and who can use it in real work, not a tutorial walkthrough. Since February 2026 I have been developing HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning: Unreal editor tools and plugins, automated play-in-editor tests, PCG scatter, and a 5 km-radius closed-mesh shell. I also built a JSON editor-automation bridge and a headless test runner that hard-fails on a false “done.” Earlier I built game UI/UX in C# at OutFusion (February–December 2022).',
+    'The posting wants people who already have Unreal Engine installed and who can use it in real work, not a tutorial walkthrough. Before HomeWorld was paused (Feb – Dec 2026) I have been developing HomeWorld, a private Unreal Engine 5.8 / C++ prototyping environment for a game I’m planning: Unreal editor tools and plugins, automated play-in-editor tests, PCG scatter, and a 5 km-radius closed-mesh shell. I also built a JSON editor-automation bridge and a headless test runner that hard-fails on a false “done.” Earlier I built game UI/UX in C# at OutFusion (February–December 2022).',
     'I want to be clear about two things. First, I will confirm on the form whether my current Windows setup and display can capture screenshots over 2.5 megapixels, as the posting requires; I am not treating that as already verified from here. Second, the public listing’s structured data lists applicant location as the US, while the body describes a remote contractor role paid weekly on Stripe or Wise and only rules out H-1B and STEM OPT. I live in Canada. If you cannot engage Canadian contractors, please say so and I will not take further time.',
   ],
   signoff: 'Thanks for your time — Luke Thompson',
   primaryCta: TOOLS_WRITEUP,
   featured: HOMEWORLD_GAME,
-  other: [HOMEWORLD_TOOLS, DREAMSTEAD, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/mercor.pdf',
+  other: [HOMEWORLD_TOOLS, DREAMFLOW_PROJECT, PORTFOLIO_STUDIO, SHIFT, OUTFUSION, TRUCKSAIL, EVENICA],
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the Mercor Unreal Engine on Windows contract.',
 }
 
@@ -202,7 +189,7 @@ export const CSCGENERATION_PITCH: Pitch = {
   letterHeading: 'Hi CSC Generation hiring team',
   letter: [
     'I’m applying for the Junior Software Engineer role (remote, US or Canada) on the platform team at One Kings Lane. I’m in Hamilton, Ontario, legally authorized to work in Canada without sponsorship, and available immediately. I can attend the mandatory in-person interview in Toronto.',
-    'The posting is full-stack work on shared tooling used across e-commerce brands — React and TypeScript on the front end, Node on the back end, small pull requests, tests, and disciplined use of AI coding tools. The parts I can already show are React, TypeScript, tests, and that discipline. Portfolio Studio is a shipped React/TypeScript/Vite site with a Supabase (Postgres) backend and GitHub Actions deploys. Shift is a shipped TypeScript game with 83 Vitest test files. I use coding agents every day — Cursor and OpenCode — and I review their diffs; merge gates and tests have to pass first. I built and run DreamFlow: every change is a small pull request, tests are written first and must fail before the code is written, and CI must pass before a change merges. In employed roles I built and tested C# REST integrations at OutFusion and JS/SQL tooling at TruckSail.',
+    'The posting is full-stack work on shared tooling used across e-commerce brands — React and TypeScript on the front end, Node on the back end, small pull requests, tests, and disciplined use of AI coding tools. The parts I can already show are React, TypeScript, tests, and that discipline. Portfolio Studio is a shipped React/TypeScript/Vite site with a Supabase (Postgres) backend and GitHub Actions deploys. Shift is a shipped TypeScript game with 83 Vitest test files. I use coding agents every day — Cursor and OpenCode — and I review their diffs; merge gates and tests have to pass first. DreamStead’s DreamFlow keeps coding agents honest: small, tested changes that match what was meant, with a person keeping the last word. Learn more at https://dreamstead.ca/. In employed roles I built and tested C# REST integrations at OutFusion and JS/SQL tooling at TruckSail.',
     'I want to be clear about gaps. I have not built a production Node.js backend, and I have not used Express, Next.js, or Claude Code. I have not worked on e-commerce storefronts or a shared component library as a job. I would expect to learn your Node services, design system, and review practices on the team.',
   ],
   signoff: 'Thanks for your time — Luke Thompson',
@@ -211,7 +198,7 @@ export const CSCGENERATION_PITCH: Pitch = {
     href: 'https://xylardark.github.io/Portfolio-Studio/u/admin/portfolio',
   },
   featured: PORTFOLIO_STUDIO,
-  other: [SHIFT, DREAMSTEAD, HOMEWORLD_TOOLS, OUTFUSION, TRUCKSAIL, EVENICA],
-  resumePath: '/resumes/cscgeneration.pdf',
+  other: [SHIFT, DREAMFLOW_PROJECT, HOMEWORLD_TOOLS, OUTFUSION, TRUCKSAIL, EVENICA],
+  resumePath: '/resumes/luke-thompson-ai-tooling.pdf',
   resumeBlurb: 'One-page résumé tailored for the CSC Generation Junior Software Engineer role.',
 }
