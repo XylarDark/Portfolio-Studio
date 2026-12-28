@@ -54,8 +54,8 @@ export const DREAMFLOW_PROJECT: PitchProject = {
       heading: 'Development waves',
       bullets: [
         '**Wave 0 · Current: Foundation and reliability.** A clean, repeatable local workflow, so every change runs predictably and checks stay fast. In progress.',
-        '**Wave 1 · Next: Safe parallel work.** Several independent changes moving forward side by side, without getting in each other’s way. Planned.',
-        '**Wave 2 · Upcoming: Hands-off local delivery and recovery.** Smooth coordination of local work and reliable recovery when a run is interrupted, preparing for the free local early-access kit. Planned.',
+        '**Wave 1 · Next: Real-world proof runs.** Running the full workflow end to end on real DreamStead work, including an external project, once Wave 0 wraps up. Planned.',
+        '**Wave 2 · Upcoming: Broader automation and polish.** Stronger automatic quality checks, broader repeatable automation, clearer visibility into every change, and a more polished everyday experience once real-world proof confirms reliability, preparing for the free local early-access kit. Planned.',
       ],
     },
   ],
