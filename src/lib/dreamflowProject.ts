@@ -42,6 +42,15 @@ export const DREAMFLOW_PROJECT: PitchProject = {
     'DreamStead’s DreamFlow keeps coding agents honest. I’m building it so an idea becomes small, tested changes that match what was meant, while taste, safety, and the last word stay with a person. DreamFlow is early software, and early access is planned as a free local kit.',
   sections: [
     {
+      heading: 'DreamStead’s DreamFlow: public preview',
+      body:
+        'I built DreamFlow’s public preview to share with the developer community and show how I approach AI-assisted development. AI coding agents can make a test pass by changing the test, and the preview catches that with three checks you run on your own machine. The first confirms a new test failed before the fix and wasn’t edited afterward. The second keeps existing tests and protected files from being changed. The third limits how many files one change can touch. In the short demo, a test edited to cheat is refused and an honest fix is accepted. It’s free, MIT-licensed, and needs no model key. The full DreamFlow system is still being built.',
+      links: [
+        { label: 'DreamStead', href: 'https://dreamstead.ca' },
+        { label: 'DreamFlow preview on GitHub', href: 'https://github.com/DreamStead/dreamflow-beta' },
+      ],
+    },
+    {
       heading: 'What DreamFlow delivers',
       bullets: [
         '**Small, tested changes:** bring an idea and get back small, tested changes that match what was asked for.',
@@ -59,7 +68,10 @@ export const DREAMFLOW_PROJECT: PitchProject = {
       ],
     },
   ],
-  links: [{ label: 'DreamFlow at DreamStead', href: 'https://dreamstead.ca/' }],
+  links: [
+    { label: 'DreamStead', href: 'https://dreamstead.ca' },
+    { label: 'DreamFlow preview on GitHub', href: 'https://github.com/DreamStead/dreamflow-beta' },
+  ],
   note: 'DreamFlow is early software. There is no launch date.',
   figures: DREAMFLOW_FIGURES,
 }

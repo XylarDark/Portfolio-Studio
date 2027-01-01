@@ -169,13 +169,21 @@ export function ProjectCard({
       {project.sections?.map((section) => (
         <div key={section.heading} className="pitch-project-section">
           <h4 className="pitch-subheading">{section.heading}</h4>
-          <ul>
-            {section.bullets.map((bullet) => (
-              <li key={bullet}>
-                <Inline text={bullet} />
-              </li>
-            ))}
-          </ul>
+          {section.body ? (
+            <p>
+              <Inline text={section.body} />
+            </p>
+          ) : null}
+          {section.bullets?.length ? (
+            <ul>
+              {section.bullets.map((bullet) => (
+                <li key={bullet}>
+                  <Inline text={bullet} />
+                </li>
+              ))}
+            </ul>
+          ) : null}
+          <ProjectLinks links={section.links} />
         </div>
       ))}
       {project.note ? <p className="pitch-note">{project.note}</p> : null}

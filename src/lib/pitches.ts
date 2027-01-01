@@ -24,7 +24,10 @@ export type PitchFigure = {
 
 export type PitchProjectSection = {
   heading: string
-  bullets: string[]
+  /** Optional prose (e.g. a public-preview blurb). */
+  body?: string
+  bullets?: string[]
+  links?: PitchLink[]
 }
 
 export type PitchProject = {
